@@ -3,8 +3,8 @@ class Grappa < Formula
 
   desc "Telegram client CLI"
   homepage "https://github.com/hmepas/grappa"
-  url "https://github.com/hmepas/grappa/archive/refs/tags/v0.2.5.tar.gz"
-  sha256 "9ab31cd40229dec29aa30ec1644a050b4dc3c5a81ac9a9976c0c2cfd7c16b726"
+  url "https://github.com/hmepas/grappa/archive/refs/tags/v0.2.6.tar.gz"
+  sha256 "fac5482d2db77099c23b67be0d6ad8c0e3b2639c492ff13dbaa75b73dda00597"
 
   head "https://github.com/hmepas/grappa.git", branch: "main"
 
